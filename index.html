@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Milk Luvv Goods - Super Cute Stationery!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">💖 Milk Luvv Goods</a>
+        <nav class="navbar">
+            <a href="#home">Home Sweet Home</a>
+            <a href="#products">Kawaii Collection</a>
+            <a href="#about">Our Cute Story</a>
+            <a href="#contact">Say Hi!</a>
+        </nav>
+        <div class="icons">
+            <div id="search-btn" class="fas fa-search subtle-pulse"></div>
+            <div id="cart-btn" class="fas fa-shopping-cart subtle-pulse"></div>
+            <div id="menu-btn" class="fas fa-bars subtle-pulse"></div>
+        </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="#home">Home Sweet Home</a>
+        <a href="#products">Kawaii Collection</a>
+        <a href="#about">Our Cute Story</a>
+        <a href="#contact">Say Hi!</a>
+    </nav>
+    
+    <section class="home" id="home">
+        <div class="content">
+            <h1 class="fade-in-blur">✨ Your Daily Dose of Kawaii & Aesthetic! ✨</h1>
+            <h3>Super Adorable Stationery to Brighten Your Day!</h3>
+            <p>Get ready to fall in love with our adorable notebooks, pens that glide like a dream, and super cute desk accessories. Make every study session and creative moment extra special! 🎀</p>
+            <a href="#products" class="btn">Shop the Cuteness! <i class="fas fa-heart"></i></a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2 class="heading">💖 Our Cutest Must-Haves! 💖</h2>
+        
+        <div class="product-grid">
+            
+            <div class="product-card fade-in">
+                <img src="image/product1.png" alt="Dreamy Cloud Notebook">
+                <h3>Dreamy Cloud Notebook ☁️</h3>
+                <p>Super soft-cover notebook with aesthetic pastel sky gradients. Perfect for all your secret thoughts and cute doodles!</p>
+                <div class="price">$14.00</div>
+                <button class="add-to-cart-btn" data-product-id="1">Add to My Basket!</button>
+            </div>
+            
+            <div class="product-card fade-in">
+                <img src="image/product2.png" alt="Fluffy Cloud Eraser Set">
+                <h3>Fluffy Cloud Eraser Set! ✨</h3>
+                <p>So cute! Cloud-shaped erasers in soft pastel colors. Make mistakes look cuter~</p>
+                <div class="price">$6.50</div>
+                <button class="add-to-cart-btn" data-product-id="2">Add to My Basket!</button>
+            </div>
+            
+            <div class="product-card fade-in">
+                <img src="image/product3.png" alt="Magic Pastel Gel Pen Set">
+                <h3>Magic Pastel Gel Pen Set 🌈</h3>
+                <p>Super smooth gel pens with soft ink colors and aesthetic transparent barrels. Make your writing extra pretty!</p>
+                <div class="price">$11.00</div>
+                <button class="add-to-cart-btn" data-product-id="3">Add to My Basket!</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="heading">💕 Our Heartfelt Story! 💕</h2>
+        <div class="content">
+            <p>Milk Luvv Goods is made with love for everyone who adores super cute items! We believe pretty stationery can brighten your day and spark endless inspiration. Every item is carefully chosen to make you always happy! 💖</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#"><i class="fab fa-instagram shimmer"></i></a>
+            <a href="#"><i class="fab fa-pinterest shimmer"></i></a>
+            <a href="#"><i class="fab fa-tumblr shimmer"></i></a>
+        </div>
+        <p>&copy; 2025 Milk Luvv Goods. All rights reserved. | <span class="dreamy-glow">Made with Pure Love & Sparkles! ✨</span></p>
+    </footer>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <span class="close-btn">&times;</span>
+            <h3>🛍️ Your Super Cute Basket! 🛍️</h3>
+            <div id="cart-items">
+                <p class="empty-cart-msg">Awww... your basket is still empty, let's fill it with cute goodies!</p>
+            </div>
+            <div class="cart-total">Total: $<span id="cart-total-price">0.00</span></div>
+            <button class="btn checkout-btn">Checkout Now! 🎀</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
